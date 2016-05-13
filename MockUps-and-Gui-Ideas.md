@@ -33,6 +33,7 @@
 - Maybe animated background ? like in Start-Window
 - Colors: Black, White, Light-Grey, Dark-Grey. see above
 - default Border like StartWindow
+- the player-label will be bold, if it is their turn.
 
 ## Menu-Window
 
