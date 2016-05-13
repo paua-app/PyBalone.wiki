@@ -4,7 +4,8 @@
 
 ###### Image
 
--- coming-soon
+![StartWindow](https://github.com/paua-app/PyBalone/blob/master/Resources/ForWiki/MockUps/StartWindow.jpg?raw=true)
+** Note: The Order isn't right. The field isn't right. it should only show an abstract version of our UI
 
 ###### Description
 
@@ -22,7 +23,8 @@
 
 ###### Image
 
--- coming soon
+![MainWindow](https://github.com/paua-app/PyBalone/blob/master/Resources/ForWiki/MockUps/MainWindow.jpg?raw=true)
+** Note: It should show only an abstract version of our MainWindow. Playernames are placeholders and the field isn't right
 
 ###### Description
 
@@ -39,7 +41,8 @@
 
 ###### Image
 
--- coming soon
+![MenuWindow](https://github.com/paua-app/PyBalone/blob/master/Resources/ForWiki/MockUps/Menu.jpg?raw=true)
+** Note: a button is missing, the buttonnames aren't right
 
 ###### Description
 
