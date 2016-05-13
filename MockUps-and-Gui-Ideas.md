@@ -43,6 +43,7 @@
 
 ![MenuWindow](https://github.com/paua-app/PyBalone/blob/master/Resources/ForWiki/MockUps/Menu.jpg?raw=true)
 ** Note: a button is missing, the buttonnames aren't right
+** Ignore: The text outside
 
 ###### Description
 
