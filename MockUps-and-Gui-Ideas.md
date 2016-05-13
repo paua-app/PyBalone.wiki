@@ -4,7 +4,7 @@
 
 ###### Image
 
--- Image Coming-soon
+-- coming-soon
 
 ###### Description
 
@@ -42,7 +42,7 @@
 
 ###### Description
 
-- 5 Buttons ("Continue", "Save Game", "Level", "Statistics", "Exit"
+- 5 Buttons ("Continue", "Save Game", "Level", "Statistics", "Exit")
 - No animated Background
 - Buttons looks pressed when you click on them
 - without default boarder (of course)
