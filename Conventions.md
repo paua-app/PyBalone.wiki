@@ -1,7 +1,4 @@
-Here some ideas for our coding style, feel free to comment on them:
-
-
-# Coding style
+# Conventions
 
 ## Naming convention
 Names begin with a lower case letter and are written in camel-case, meaning every subword begins with a upper case letter, e.g. `calculateAbsolutePlayerPosition()`.
