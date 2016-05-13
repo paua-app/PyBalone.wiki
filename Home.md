@@ -1,1 +1,4 @@
-Welcome to the PyBalone wiki!
+# Important Things
+
+- MockUps for PyBalone and Gui-Ideas
+- Conventions
