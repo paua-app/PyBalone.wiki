@@ -1,0 +1,1 @@
+On this site we want to document ideas for the implementation of the gui
