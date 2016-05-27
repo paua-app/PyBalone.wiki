@@ -11,7 +11,7 @@ Here' some basic ideas of how to create things:
 Now there're two solutions to manage input and rendering in a smart way so that a UI class doesn't have to register a control to any other classes. The first:
 * There's a class that hold all controls and managed input events and renderes them.
 * Every control is created via a factory `UIComponentFactory` or something like that.
- * The factory will create the control and add this to this overall control holding class.
+ * The factory will create the control and add this to this overall control holding class. There's no observer pattern here, the only one would be in the UI class for implementing logic to an input event.
 
 The second way:
 * There's also a class where all controls will register them in order to receive input (via observer pattern).
